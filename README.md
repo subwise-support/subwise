@@ -31,30 +31,27 @@ python3 -m http.server 8000
 
 ## Placeholders to replace before publishing
 
+Support email: support.subwise@gmail.com (already filled in). Site: https://subwise-support.github.io/subwise/
+
 Search for `TODO` in the folder to find each one.
 
 | Placeholder | Where |
 | --- | --- |
 | App Store URL (`href="#"` on the "Download on the App Store" buttons) | `index.html` (hero and bottom call to action). Consider swapping the button for Apple's official badge artwork. |
-| `support@example.com` | `privacy.html`, `terms.html`, `support.html` |
-| `[Developer Name]` (developer or legal entity) | `privacy.html`, `terms.html` |
-| `[Country]` (where you are based; governing law in the Terms) | `privacy.html`, `terms.html` |
-| `https://example.com` (real domain) | `<link rel="canonical">` and `og:` tags in every page except `404.html`, `robots.txt`, `sitemap.xml` |
 
 If you change what the app does with data (for example adding analytics, crash reporting, sync or a new network request), update `privacy.html`, its "Last updated" date, and the App Store privacy label.
 
 ## URLs to use
 
-Replace `https://example.com` with your domain.
 
 **In the app (paywall and Settings links)**
-- Privacy Policy: `https://example.com/privacy.html`
-- Terms of Use: `https://example.com/terms.html`
+- Privacy Policy: `https://subwise-support.github.io/subwise/privacy.html`
+- Terms of Use: `https://subwise-support.github.io/subwise/terms.html`
 
 **In App Store Connect**
-- Privacy Policy URL: `https://example.com/privacy.html`
-- Support URL: `https://example.com/support.html`
-- Marketing URL: `https://example.com/`
+- Privacy Policy URL: `https://subwise-support.github.io/subwise/privacy.html`
+- Support URL: `https://subwise-support.github.io/subwise/support.html`
+- Marketing URL: `https://subwise-support.github.io/subwise/`
 - Because the Terms page is a custom EULA-style page, you can either keep Apple's Standard EULA in App Store Connect and link `terms.html` from the app description, or add it as a custom license agreement. Either way, apps with in-app purchases should show a link to the Terms of Use on the paywall.
 
 ## Notes

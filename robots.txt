@@ -1,5 +1,4 @@
-# TODO: replace https://example.com with the real domain
 User-agent: *
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://subwise-support.github.io/subwise/sitemap.xml
